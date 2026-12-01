@@ -1,0 +1,7 @@
+# lst 是哈希→文件名映射数据，必须保证行尾统一为 LF
+# 否则任何一次 CRLF 往返都会让整份映射与游戏原始数据失配
+*.lst text eol=lf
+
+# 说明类文本同样固定为 LF，避免 diff 噪音
+*.txt text eol=lf
+*.md  text eol=lf
