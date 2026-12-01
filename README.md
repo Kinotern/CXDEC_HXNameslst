@@ -9,7 +9,7 @@
 | 会社 | 作品 | steam | HF | 其他 |
 | --- | --- | --- | --- | --- |
 | Yuzusoft | 魔女的夜宴 (SanobaWitch) | ✅ 完成（99.965%，剩 17 条） | 无 | — |
-| Yuzusoft | 星光咖啡馆与死神之蝶 (CafeStella) | 处理中 | 处理中 | — |
+| Yuzusoft | 星光咖啡馆与死神之蝶 (CafeStella) | 99.886%（剩 55 条） | 99.931%（剩 28 条） | — |
 | Yuzusoft | 天使纷扰 (TenshiSouzou) | 无 | 处理中 | — |
 | Yuzusoft | 吸血鬼爱搞事 (DRACU-RIOT!) | 处理中 | 处理中 | — |
 | Yuzusoft | 蜜雪冰城 (LimeLight Lemonade Jam) | — | — | JP 处理中 |
@@ -30,8 +30,14 @@
 
 `CafeStella`
 
-- **steam 版本**：处理中
-- **HF 版本**：处理中
+- **steam 版本**：恢复进度 **99.886%**，剩余 55 个条目
+  - `adult` 29 个（28 张 280×157 缩略图 + 1 个 2.7 KB 文本）
+  - `data` 15 个（`sound` 日文音效、`thum`、`image`）
+  - `uipsd` 6 个（多为 5 字节空 ini/func）
+  - `bgimage` 3 个、`evimage/sd` 2 个
+- **HF 版本**：恢复进度 **99.931%**，剩余 28 个条目（含 1 个哨兵占位 `!warning.txt`）
+  - `data` 18 个、`uipsd` 7 个、`bgimage` 4 个、`evimage` 3 个、其余各 1 个
+  - HF 为全年龄发行，包内无 `adult`/`patch`/`patch_adult`；对应条目已并入 HF 版 lst
 
 ### 天使纷扰
 
