@@ -106,7 +106,7 @@
   - JP：`bsis_ev_001.txt.scn`、`bsis_end_001.txt.scn`、`bsis_badend.txt.scn`；Steam/HF：`steam_ev_001.txt.scn`
   - 来源：三份 `unencrypted/` 明文树（HF 43 个、JP 153 个、Steam 43 个文件），再用 `bsis/steam × ev/sx/rf/end/badend × 001–999` 网格补全（125 万组）
 - **R18 补丁**（`patch_append1~5`，**三版通用**）：已并入三份 lst 的统计
-- lst 规模：steam/HF **15 684 行**，JP **21 194 行**；反算全部 0 错，前人原 11 115 条全部保留
+- lst 规模：steam/HF **15 684 行**（15 644 文件 + 40 目录），JP **21 249 行**（21 209 文件 + 40 目录）；反算全部 0 错，前人原 11 115 条全部保留
 - 挖到的命名规律：
   - 语音 = `v_<4字母角色>_<5位数字>.ogg`（`v_asmi_56820.ogg`，数字按 10 步进），出自 PSB 的 `"voice"` 字段
   - 环境音 = `<数字>_<日文名>_loop.ogg`（`2005_空調01_loop.ogg`）
